@@ -9,15 +9,15 @@ COLOCAR FOTO DO ORGANOGRAMA
 
 
 
-** Modelagem da Solicitação de Precificação
+* Modelagem da Solicitação de Precificação
 COLOCAR FOTO DO ORGANOGRAMA
 
 
-*** Modelagem do Monitoramento de Vendas
+* Modelagem do Monitoramento de Vendas
 
 COLOCAR FOTO DO ORGANOGRAMA
 
 
-**** Modelagem do Acompanhamento de Solicitações
+* Modelagem do Acompanhamento de Solicitações
 
 COLOCAR FOTO DO ORGANOGRAMA
