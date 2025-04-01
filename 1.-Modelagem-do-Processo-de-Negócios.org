@@ -1,7 +1,9 @@
 * Modelagem Da Precificação
 
 
-<img width="918" alt="image" src="https://github.com/user-attachments/assets/2938f77a-f399-4c15-8ca1-5570fa4b5ca4" />
+
+![Captura de tela 2025-04-01 192609](https://github.com/user-attachments/assets/45c26d4e-f1c7-431b-b09c-60e81aeefe44)
+
 
 * Modelagem da Solicitação de Precificação
 COLOCAR FOTO DO ORGANOGRAMA
